@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T17:40:29.409013+00:00",
-  "total": 149,
+  "generated_at": "2026-12-09T03:18:28.503035+00:00",
+  "total": 147,
   "games": [
     {
       "id": "018d937e-fd94-7238-a99b-14457502670c",
@@ -1047,6 +1047,64 @@
       }
     },
     {
+      "id": "019152f5-9009-71ea-884c-a8f60799b3ca",
+      "title": "Hunt: Showdown 1896",
+      "slug": "hunt-showdown-1896",
+      "appid": 594650,
+      "tier": "aaa",
+      "is_atl": true,
+      "is_notable": false,
+      "tags": [
+        "Multiplayer",
+        "FPS",
+        "PvP",
+        "Team-Based",
+        "Open World"
+      ],
+      "reviews": {
+        "score": 74,
+        "count": 216860,
+        "text": ""
+      },
+      "images": {
+        "capsule": "https://assets.isthereanydeal.com/019152f5-9009-71ea-884c-a8f60799b3ca/boxart.jpg?t=1796729428"
+      },
+      "trailer": "https://video.akamai.steamstatic.com/store_trailers/594650/1427015078/967b5fc7eea3d560b8e794f900650d688a17974f/1780991339/hls_264_master.m3u8?t=1780992167",
+      "steam_url": "https://store.steampowered.com/app/594650",
+      "prices": {
+        "USD": {
+          "current": 11.99,
+          "regular": 29.99,
+          "low": 11.99,
+          "low_1y": 10.16,
+          "cut": 60,
+          "currency": "USD",
+          "symbol": "$",
+          "is_atl": true
+        },
+        "CNY": {
+          "current": 51.2,
+          "regular": 128,
+          "low": 51.2,
+          "low_1y": 51.2,
+          "cut": 60,
+          "currency": "CNY",
+          "symbol": "¥",
+          "is_atl": true
+        },
+        "MYR": {
+          "current": 33.2,
+          "regular": 83.0,
+          "cut": 60,
+          "low": null,
+          "low_1y": null,
+          "currency": "MYR",
+          "symbol": "RM",
+          "is_atl": true
+        }
+      }
+    },
+    {
       "id": "018d937f-1256-71b1-a55b-4e0d94c9a912",
       "title": "POSTAL 2",
       "slug": "postal-2",
@@ -1211,64 +1269,6 @@
         "MYR": {
           "current": 32.25,
           "regular": 129.0,
-          "cut": 75,
-          "low": null,
-          "low_1y": null,
-          "currency": "MYR",
-          "symbol": "RM",
-          "is_atl": true
-        }
-      }
-    },
-    {
-      "id": "018d937f-363d-73f6-9f34-6056264e3ee0",
-      "title": "Hell Let Loose",
-      "slug": "hell-let-loose",
-      "appid": 686810,
-      "tier": "aaa",
-      "is_atl": true,
-      "is_notable": false,
-      "tags": [
-        "Shooter",
-        "Realistic",
-        "World War II",
-        "Multiplayer",
-        "Singleplayer"
-      ],
-      "reviews": {
-        "score": 83,
-        "count": 100380,
-        "text": ""
-      },
-      "images": {
-        "capsule": "https://assets.isthereanydeal.com/018d937f-363d-73f6-9f34-6056264e3ee0/boxart.jpg?t=1790185542"
-      },
-      "trailer": "https://video.akamai.steamstatic.com/store_trailers/686810/691006/f8254a7cd01cfdadd581fcf3bb72ce6e40ef1f3e/1750571043/hls_264_master.m3u8?t=1714039340",
-      "steam_url": "https://store.steampowered.com/app/686810",
-      "prices": {
-        "USD": {
-          "current": 12.49,
-          "regular": 49.99,
-          "low": 12.49,
-          "low_1y": 10.11,
-          "cut": 75,
-          "currency": "USD",
-          "symbol": "$",
-          "is_atl": true
-        },
-        "CNY": {
-          "current": 47,
-          "regular": 188,
-          "low": 47,
-          "low_1y": 40.01,
-          "cut": 75,
-          "currency": "CNY",
-          "symbol": "¥",
-          "is_atl": true
-        },
-        "MYR": {
-          "current": 34.75,
-          "regular": 139.0,
           "cut": 75,
           "low": null,
           "low_1y": null,
@@ -1817,7 +1817,7 @@
       ],
       "reviews": {
         "score": 87,
-        "count": 35563,
+        "count": 35573,
         "text": ""
       },
       "images": {
@@ -1830,7 +1830,7 @@
           "current": 12.49,
           "regular": 49.99,
           "low": 12.49,
-          "low_1y": 10.29,
+          "low_1y": 9.95,
           "cut": 75,
           "currency": "USD",
           "symbol": "$",
@@ -2323,64 +2323,6 @@
       }
     },
     {
-      "id": "018d937e-ffa2-734b-bd3a-2d399afbad2f",
-      "title": "Just Shapes & Beats",
-      "slug": "just-shapes-and-beats",
-      "appid": 531510,
-      "tier": "known",
-      "is_atl": true,
-      "is_notable": false,
-      "tags": [
-        "Rhythm",
-        "Great Soundtrack",
-        "Music",
-        "Bullet Hell",
-        "Difficult"
-      ],
-      "reviews": {
-        "score": 97,
-        "count": 24298,
-        "text": ""
-      },
-      "images": {
-        "capsule": "https://assets.isthereanydeal.com/018d937e-ffa2-734b-bd3a-2d399afbad2f/boxart.jpg?t=1786556438"
-      },
-      "trailer": "https://video.akamai.steamstatic.com/store_trailers/531510/164667/f30d7c4c446fe66980423856f4f9a9f07e070ad0/1750544922/hls_264_master.m3u8?t=1693412028",
-      "steam_url": "https://store.steampowered.com/app/531510",
-      "prices": {
-        "USD": {
-          "current": 11.99,
-          "regular": 19.99,
-          "low": 11.99,
-          "low_1y": 11.99,
-          "cut": 40,
-          "currency": "USD",
-          "symbol": "$",
-          "is_atl": true
-        },
-        "CNY": {
-          "current": 42,
-          "regular": 70,
-          "low": 42,
-          "low_1y": 42,
-          "cut": 40,
-          "currency": "CNY",
-          "symbol": "¥",
-          "is_atl": true
-        },
-        "MYR": {
-          "current": 29.4,
-          "regular": 49.0,
-          "cut": 40,
-          "low": null,
-          "low_1y": null,
-          "currency": "MYR",
-          "symbol": "RM",
-          "is_atl": true
-        }
-      }
-    },
-    {
       "id": "018d937e-fa0e-702f-90c0-227f81281fe7",
       "title": "Crypt of the Necrodancer",
       "slug": "crypt-of-the-necrodancer",
@@ -2671,64 +2613,6 @@
       }
     },
     {
-      "id": "018d937e-f842-7389-a71f-cdae61dd3fd1",
-      "title": "Warhammer 40,000: Inquisitor - Martyr",
-      "slug": "warhammer-40000-inquisitor-martyr",
-      "appid": 527430,
-      "tier": "known",
-      "is_atl": true,
-      "is_notable": false,
-      "tags": [
-        "Action RPG",
-        "Hack and Slash",
-        "RPG",
-        "Action",
-        "Loot"
-      ],
-      "reviews": {
-        "score": 76,
-        "count": 19618,
-        "text": ""
-      },
-      "images": {
-        "capsule": "https://assets.isthereanydeal.com/018d937e-f842-7389-a71f-cdae61dd3fd1/boxart.jpg?t=1786744513"
-      },
-      "trailer": null,
-      "steam_url": "https://store.steampowered.com/app/527430",
-      "prices": {
-        "USD": {
-          "current": 4.99,
-          "regular": 49.99,
-          "low": 4.99,
-          "low_1y": 4.99,
-          "cut": 90,
-          "currency": "USD",
-          "symbol": "$",
-          "is_atl": true
-        },
-        "CNY": {
-          "current": 22.2,
-          "regular": 222,
-          "low": 22.2,
-          "low_1y": 22.2,
-          "cut": 90,
-          "currency": "CNY",
-          "symbol": "¥",
-          "is_atl": true
-        },
-        "MYR": {
-          "current": 11.0,
-          "regular": 110.0,
-          "cut": 90,
-          "low": null,
-          "low_1y": null,
-          "currency": "MYR",
-          "symbol": "RM",
-          "is_atl": true
-        }
-      }
-    },
-    {
       "id": "018d96ec-9c8d-734b-965a-653ca420b59e",
       "title": "The Test",
       "slug": "the-test",
@@ -2894,64 +2778,6 @@
           "current": 43.2,
           "regular": 72.0,
           "cut": 40,
-          "low": null,
-          "low_1y": null,
-          "currency": "MYR",
-          "symbol": "RM",
-          "is_atl": true
-        }
-      }
-    },
-    {
-      "id": "018d937f-0dea-7132-a836-1d534093ce69",
-      "title": "Empires of the Undergrowth",
-      "slug": "empires-of-the-undergrowth",
-      "appid": 463530,
-      "tier": "known",
-      "is_atl": true,
-      "is_notable": false,
-      "tags": [
-        "Strategy",
-        "Simulation",
-        "Base Building",
-        "City Builder",
-        "Grand Strategy"
-      ],
-      "reviews": {
-        "score": 94,
-        "count": 18265,
-        "text": ""
-      },
-      "images": {
-        "capsule": "https://assets.isthereanydeal.com/018d937f-0dea-7132-a836-1d534093ce69/boxart.jpg?t=1796665509"
-      },
-      "trailer": "https://video.akamai.steamstatic.com/store_trailers/463530/1547654049/07d28005dfe882e70f98e72a36bf36ab6fa56d4a/1782459536/hls_264_master.m3u8?t=1782460105",
-      "steam_url": "https://store.steampowered.com/app/463530",
-      "prices": {
-        "USD": {
-          "current": 7.49,
-          "regular": 29.99,
-          "low": 7.49,
-          "low_1y": 7.49,
-          "cut": 75,
-          "currency": "USD",
-          "symbol": "$",
-          "is_atl": true
-        },
-        "CNY": {
-          "current": 24.75,
-          "regular": 99,
-          "low": 24.75,
-          "low_1y": 24.75,
-          "cut": 75,
-          "currency": "CNY",
-          "symbol": "¥",
-          "is_atl": true
-        },
-        "MYR": {
-          "current": 14.99,
-          "regular": 59.99,
-          "cut": 75,
           "low": null,
           "low_1y": null,
           "currency": "MYR",
@@ -3383,7 +3209,7 @@
       ],
       "reviews": {
         "score": 80,
-        "count": 17054,
+        "count": 17076,
         "text": ""
       },
       "images": {
@@ -4353,64 +4179,6 @@
       }
     },
     {
-      "id": "018d937f-0110-702c-b9d4-3d61c54cf1c7",
-      "title": "Cosmoteer: Starship Architect & Commander",
-      "slug": "cosmoteer-starship-architect-and-commander",
-      "appid": 799600,
-      "tier": "known",
-      "is_atl": true,
-      "is_notable": false,
-      "tags": [
-        "Sci-fi",
-        "Singleplayer",
-        "Building",
-        "Space",
-        "2D"
-      ],
-      "reviews": {
-        "score": 94,
-        "count": 12160,
-        "text": ""
-      },
-      "images": {
-        "capsule": "https://assets.isthereanydeal.com/018d937f-0110-702c-b9d4-3d61c54cf1c7/boxart.jpg?t=1794284721"
-      },
-      "trailer": "https://video.akamai.steamstatic.com/store_trailers/799600/482645/51e4a8123ce757de145ce601fdcf664fc9d033ef/1750585162/hls_264_master.m3u8?t=1690655140",
-      "steam_url": "https://store.steampowered.com/app/799600",
-      "prices": {
-        "USD": {
-          "current": 12.99,
-          "regular": 19.99,
-          "low": 12.99,
-          "low_1y": 12.99,
-          "cut": 35,
-          "currency": "USD",
-          "symbol": "$",
-          "is_atl": true
-        },
-        "CNY": {
-          "current": 44.2,
-          "regular": 68,
-          "low": 44.2,
-          "low_1y": 44.2,
-          "cut": 35,
-          "currency": "CNY",
-          "symbol": "¥",
-          "is_atl": true
-        },
-        "MYR": {
-          "current": 31.85,
-          "regular": 49.0,
-          "cut": 35,
-          "low": null,
-          "low_1y": null,
-          "currency": "MYR",
-          "symbol": "RM",
-          "is_atl": true
-        }
-      }
-    },
-    {
       "id": "018d937f-0157-70c2-8748-cd3843a43692",
       "title": "Trine 4: The Nightmare Prince",
       "slug": "trine-4-the-nightmare-prince",
@@ -4527,64 +4295,6 @@
       }
     },
     {
-      "id": "018d937f-1600-72f4-82e7-58443c1477b3",
-      "title": "Momodora: Reverie Under the Moonlight - Soundtrack Bundle",
-      "slug": "momodora-reverie-under-the-moonlight-soundtrack-bundle",
-      "appid": 428550,
-      "tier": "known",
-      "is_atl": true,
-      "is_notable": false,
-      "tags": [
-        "Metroidvania",
-        "2D Platformer",
-        "Side Scroller",
-        "Pixel Graphics",
-        "Exploration"
-      ],
-      "reviews": {
-        "score": 93,
-        "count": 10584,
-        "text": ""
-      },
-      "images": {
-        "capsule": "https://assets.isthereanydeal.com/018d937f-1600-72f4-82e7-58443c1477b3/boxart.jpg"
-      },
-      "trailer": "https://video.akamai.steamstatic.com/store_trailers/428550/51869/93ab208dd401b76ab4b84f10f727985e4c0e4cdf/1750529824/hls_264_master.m3u8?t=1485492906",
-      "steam_url": "https://store.steampowered.com/app/428550",
-      "prices": {
-        "USD": {
-          "current": 2.39,
-          "regular": 11.99,
-          "low": 2.39,
-          "low_1y": 2.39,
-          "cut": 80,
-          "currency": "USD",
-          "symbol": "$",
-          "is_atl": true
-        },
-        "CNY": {
-          "current": 8,
-          "regular": 40,
-          "low": 8,
-          "low_1y": 8,
-          "cut": 80,
-          "currency": "CNY",
-          "symbol": "¥",
-          "is_atl": true
-        },
-        "MYR": {
-          "current": 4.6,
-          "regular": 23.0,
-          "cut": 80,
-          "low": null,
-          "low_1y": null,
-          "currency": "MYR",
-          "symbol": "RM",
-          "is_atl": true
-        }
-      }
-    },
-    {
       "id": "018d937f-3d22-7234-9fdb-3f73011e948b",
       "title": "Turnip Boy Commits Tax Evasion",
       "slug": "turnip-boy-commits-tax-evasion",
@@ -4634,6 +4344,64 @@
           "current": 6.4,
           "regular": 32.0,
           "cut": 80,
+          "low": null,
+          "low_1y": null,
+          "currency": "MYR",
+          "symbol": "RM",
+          "is_atl": true
+        }
+      }
+    },
+    {
+      "id": "018d937f-3cf9-7275-b6f6-847bdba4a813",
+      "title": "Assemble with Care",
+      "slug": "assemble-with-care",
+      "appid": 1202900,
+      "tier": "known",
+      "is_atl": true,
+      "is_notable": false,
+      "tags": [
+        "Casual",
+        "Indie",
+        "Puzzle",
+        "Relaxing",
+        "Short"
+      ],
+      "reviews": {
+        "score": 90,
+        "count": 9738,
+        "text": ""
+      },
+      "images": {
+        "capsule": "https://assets.isthereanydeal.com/018d937f-3cf9-7275-b6f6-847bdba4a813/boxart.jpg?t=1786296314"
+      },
+      "trailer": "https://video.akamai.steamstatic.com/store_trailers/1202900/293522/25daf940a1dc4a535e3513ed984b7be04cf3111a/1750638618/hls_264_master.m3u8?t=1762967967",
+      "steam_url": "https://store.steampowered.com/app/1202900",
+      "prices": {
+        "USD": {
+          "current": 1.99,
+          "regular": 7.99,
+          "low": 1.99,
+          "low_1y": 0.79,
+          "cut": 75,
+          "currency": "USD",
+          "symbol": "$",
+          "is_atl": true
+        },
+        "CNY": {
+          "current": 8.25,
+          "regular": 33,
+          "low": 8.25,
+          "low_1y": 5.36,
+          "cut": 75,
+          "currency": "CNY",
+          "symbol": "¥",
+          "is_atl": true
+        },
+        "MYR": {
+          "current": 4.99,
+          "regular": 19.99,
+          "cut": 75,
           "low": null,
           "low_1y": null,
           "currency": "MYR",
@@ -4875,6 +4643,64 @@
       }
     },
     {
+      "id": "018d937f-1561-70ec-8bd3-e28d24e0f45f",
+      "title": "Goodbye Deponia Premium",
+      "slug": "goodbye-deponia-premium",
+      "appid": 241910,
+      "tier": "known",
+      "is_atl": true,
+      "is_notable": false,
+      "tags": [
+        "Adventure",
+        "Point & Click",
+        "Comedy",
+        "Singleplayer",
+        "Indie"
+      ],
+      "reviews": {
+        "score": 89,
+        "count": 2105,
+        "text": ""
+      },
+      "images": {
+        "capsule": "https://assets.isthereanydeal.com/018d937f-1561-70ec-8bd3-e28d24e0f45f/boxart.jpg"
+      },
+      "trailer": "https://video.akamai.steamstatic.com/store_trailers/241910/13653/2ec5725b8434ba1df320feaea842ca3a4eaad477/1751258618/hls_264_master.m3u8?t=1447358847",
+      "steam_url": "https://store.steampowered.com/app/241910",
+      "prices": {
+        "USD": {
+          "current": 2.49,
+          "regular": 24.99,
+          "low": 2.49,
+          "low_1y": 2.49,
+          "cut": 90,
+          "currency": "USD",
+          "symbol": "$",
+          "is_atl": true
+        },
+        "CNY": {
+          "current": 9.2,
+          "regular": 92,
+          "low": 8,
+          "low_1y": 9.2,
+          "cut": 90,
+          "currency": "CNY",
+          "symbol": "¥",
+          "is_atl": false
+        },
+        "MYR": {
+          "current": 4.9,
+          "regular": 49.0,
+          "cut": 90,
+          "low": null,
+          "low_1y": null,
+          "currency": "MYR",
+          "symbol": "RM",
+          "is_atl": true
+        }
+      }
+    },
+    {
       "id": "018d937f-1ac6-72df-9e3a-e7ac38a0ed51",
       "title": "ICBM",
       "slug": "icbm",
@@ -4933,55 +4759,55 @@
       }
     },
     {
-      "id": "018d937f-711f-733e-a6a3-034844532948",
-      "title": "My Furry Protogen",
-      "slug": "my-furry-protogen",
-      "appid": 2009010,
-      "tier": "other",
+      "id": "018d937f-13b9-71db-9f18-5cabdc16ba07",
+      "title": "Kero Blaster: Rhythm Edition",
+      "slug": "kero-blaster-rhythm-edition",
+      "appid": 292500,
+      "tier": "known",
       "is_atl": true,
       "is_notable": false,
       "tags": [
-        "Visual Novel",
-        "Adventure",
-        "Casual",
-        "Dating Sim",
-        "Cyberpunk"
+        "Side Scroller",
+        "Platformer",
+        "Shoot 'Em Up",
+        "Difficult",
+        "Shooter"
       ],
       "reviews": {
-        "score": 89,
-        "count": 967,
+        "score": 94,
+        "count": 1173,
         "text": ""
       },
       "images": {
-        "capsule": "https://assets.isthereanydeal.com/018d937f-711f-733e-a6a3-034844532948/boxart.jpg?t=1786393560"
+        "capsule": "https://assets.isthereanydeal.com/018d937f-13b9-71db-9f18-5cabdc16ba07/boxart.jpg"
       },
-      "trailer": null,
-      "steam_url": "https://store.steampowered.com/app/2009010",
+      "trailer": "https://video.akamai.steamstatic.com/store_trailers/292500/45876/3edfcb62f1667f6a3a03ae7cdbcdb487a076acde/1751260112/hls_264_master.m3u8?t=1447378723",
+      "steam_url": "https://store.steampowered.com/app/292500",
       "prices": {
         "USD": {
-          "current": 1.74,
-          "regular": 4.99,
-          "low": 1.74,
-          "low_1y": 1.74,
-          "cut": 65,
+          "current": 4.61,
+          "regular": 13.99,
+          "low": 4.61,
+          "low_1y": 4.61,
+          "cut": 67,
           "currency": "USD",
           "symbol": "$",
           "is_atl": true
         },
         "CNY": {
-          "current": 8.75,
-          "regular": 25,
-          "low": 8.75,
-          "low_1y": 8.75,
-          "cut": 65,
+          "current": 14.85,
+          "regular": 45,
+          "low": 13.99,
+          "low_1y": 14.85,
+          "cut": 67,
           "currency": "CNY",
           "symbol": "¥",
-          "is_atl": true
+          "is_atl": false
         },
         "MYR": {
-          "current": 5.04,
-          "regular": 14.4,
-          "cut": 65,
+          "current": 6.9,
+          "regular": 23.0,
+          "cut": 70,
           "low": null,
           "low_1y": null,
           "currency": "MYR",
@@ -5065,7 +4891,7 @@
       ],
       "reviews": {
         "score": 87,
-        "count": 729,
+        "count": 733,
         "text": ""
       },
       "images": {
@@ -5098,6 +4924,64 @@
           "current": 1.5,
           "regular": 15.0,
           "cut": 90,
+          "low": null,
+          "low_1y": null,
+          "currency": "MYR",
+          "symbol": "RM",
+          "is_atl": true
+        }
+      }
+    },
+    {
+      "id": "018d937f-17bd-7336-ac37-d4ec1f501933",
+      "title": "Tennis Elbow 2013 - Four Pack",
+      "slug": "tennis-elbow-2013-four-pack",
+      "appid": 346470,
+      "tier": "other",
+      "is_atl": true,
+      "is_notable": false,
+      "tags": [
+        "Tennis",
+        "Sports",
+        "Simulation",
+        "Indie",
+        "Multiplayer"
+      ],
+      "reviews": {
+        "score": 93,
+        "count": 675,
+        "text": ""
+      },
+      "images": {
+        "capsule": "https://assets.isthereanydeal.com/018d937f-17bd-7336-ac37-d4ec1f501933/boxart.jpg"
+      },
+      "trailer": "https://video.akamai.steamstatic.com/store_trailers/346470/30579/ed451eca77ef47b800f089cc26caf56663684ed2/1751275025/hls_264_master.m3u8?t=1447368252",
+      "steam_url": "https://store.steampowered.com/app/346470",
+      "prices": {
+        "USD": {
+          "current": 22.49,
+          "regular": 44.99,
+          "low": 22.49,
+          "low_1y": 22.49,
+          "cut": 50,
+          "currency": "USD",
+          "symbol": "$",
+          "is_atl": true
+        },
+        "CNY": {
+          "current": 90,
+          "regular": 180,
+          "low": 90,
+          "low_1y": 90,
+          "cut": 50,
+          "currency": "CNY",
+          "symbol": "¥",
+          "is_atl": true
+        },
+        "MYR": {
+          "current": 14.39,
+          "regular": 35.99,
+          "cut": 60,
           "low": null,
           "low_1y": null,
           "currency": "MYR",
@@ -5877,7 +5761,7 @@
       ],
       "reviews": {
         "score": 90,
-        "count": 81840,
+        "count": 81852,
         "text": ""
       },
       "images": {
@@ -5968,6 +5852,64 @@
           "current": 23.52,
           "regular": 84.0,
           "cut": 72,
+          "low": null,
+          "low_1y": null,
+          "currency": "MYR",
+          "symbol": "RM",
+          "is_atl": false
+        }
+      }
+    },
+    {
+      "id": "018d937f-4385-73cd-abfc-dc95e5e04166",
+      "title": "The Outlast Trials",
+      "slug": "the-outlast-trials",
+      "appid": 1304930,
+      "tier": "aaa",
+      "is_atl": false,
+      "is_notable": false,
+      "tags": [
+        "Horror",
+        "Multiplayer",
+        "Co-op",
+        "Survival Horror",
+        "Psychological Horror"
+      ],
+      "reviews": {
+        "score": 92,
+        "count": 107514,
+        "text": ""
+      },
+      "images": {
+        "capsule": "https://assets.isthereanydeal.com/018d937f-4385-73cd-abfc-dc95e5e04166/boxart.jpg?t=1796776819"
+      },
+      "trailer": "https://video.akamai.steamstatic.com/store_trailers/1304930/2088211010/daa115092484bd631ad18d122608d610417c4352/1774361779/hls_264_master.m3u8?t=1774362778",
+      "steam_url": "https://store.steampowered.com/app/1304930",
+      "prices": {
+        "USD": {
+          "current": 11.99,
+          "regular": 39.99,
+          "low": 3.99,
+          "low_1y": 3.99,
+          "cut": 70,
+          "currency": "USD",
+          "symbol": "$",
+          "is_atl": false
+        },
+        "CNY": {
+          "current": 40.8,
+          "regular": 136,
+          "low": 13.6,
+          "low_1y": 13.6,
+          "cut": 70,
+          "currency": "CNY",
+          "symbol": "¥",
+          "is_atl": false
+        },
+        "MYR": {
+          "current": 26.4,
+          "regular": 88.0,
+          "cut": 70,
           "low": null,
           "low_1y": null,
           "currency": "MYR",
@@ -6747,7 +6689,7 @@
       ],
       "reviews": {
         "score": 87,
-        "count": 48386,
+        "count": 48392,
         "text": ""
       },
       "images": {
@@ -7385,7 +7327,7 @@
       ],
       "reviews": {
         "score": 90,
-        "count": 39949,
+        "count": 39957,
         "text": ""
       },
       "images": {
@@ -7791,11 +7733,11 @@
       ],
       "reviews": {
         "score": 90,
-        "count": 26856,
+        "count": 26898,
         "text": ""
       },
       "images": {
-        "capsule": "https://assets.isthereanydeal.com/018d937f-3126-702e-b690-b994a1b751b7/boxart.jpg?t=1792431621"
+        "capsule": "https://assets.isthereanydeal.com/018d937f-3126-702e-b690-b994a1b751b7/boxart.jpg?t=1796753114"
       },
       "trailer": "https://video.akamai.steamstatic.com/store_trailers/622650/1882969911/8aa319f862f0aad45a469b172fa39d2cfcd97ff6/1783618776/hls_264_master.m3u8?t=1783619099",
       "steam_url": "https://store.steampowered.com/app/622650",
@@ -8577,64 +8519,6 @@
         "MYR": {
           "current": 30.5,
           "regular": 61.0,
-          "cut": 50,
-          "low": null,
-          "low_1y": null,
-          "currency": "MYR",
-          "symbol": "RM",
-          "is_atl": false
-        }
-      }
-    },
-    {
-      "id": "018d937f-35c5-70d5-a535-c53dbe01e0a3",
-      "title": "Contrast: Collector's Edition",
-      "slug": "contrast-collectors-edition",
-      "appid": 224460,
-      "tier": "known",
-      "is_atl": false,
-      "is_notable": false,
-      "tags": [
-        "Female Protagonist",
-        "Indie",
-        "Adventure",
-        "Noir",
-        "Puzzle"
-      ],
-      "reviews": {
-        "score": 90,
-        "count": 4607,
-        "text": ""
-      },
-      "images": {
-        "capsule": "https://assets.isthereanydeal.com/018d937f-35c5-70d5-a535-c53dbe01e0a3/boxart.jpg"
-      },
-      "trailer": null,
-      "steam_url": "https://store.steampowered.com/app/224460",
-      "prices": {
-        "USD": {
-          "current": 7.49,
-          "regular": 14.99,
-          "low": 3.74,
-          "low_1y": 3.74,
-          "cut": 50,
-          "currency": "USD",
-          "symbol": "$",
-          "is_atl": false
-        },
-        "CNY": {
-          "current": 24,
-          "regular": 48,
-          "low": 12,
-          "low_1y": 12,
-          "cut": 50,
-          "currency": "CNY",
-          "symbol": "¥",
-          "is_atl": false
-        },
-        "MYR": {
-          "current": 15.5,
-          "regular": 31.0,
           "cut": 50,
           "low": null,
           "low_1y": null,
