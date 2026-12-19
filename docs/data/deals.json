@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:40:34.513867+00:00",
+  "generated_at": "2026-12-19T21:19:21.371311+00:00",
   "total": 300,
   "games": [
     {
@@ -14681,7 +14681,7 @@
       ],
       "reviews": {
         "score": 89,
-        "count": 22543,
+        "count": 22551,
         "text": ""
       },
       "images": {
@@ -14994,6 +14994,54 @@
           "low": 32.34,
           "low_1y": 28.46,
           "cut": 67,
+          "currency": "CNY",
+          "symbol": "¥",
+          "is_atl": true
+        }
+      }
+    },
+    {
+      "id": "018d937f-3e89-70ec-9343-ea7ff430d5da",
+      "title": "ATRI -My Dear Moments",
+      "slug": "atri-my-dear-moments",
+      "appid": 1230140,
+      "tier": "known",
+      "is_atl": true,
+      "is_notable": false,
+      "tags": [
+        "Visual Novel",
+        "Anime",
+        "Cute",
+        "Story Rich",
+        "Romance"
+      ],
+      "reviews": {
+        "score": 98,
+        "count": 21774,
+        "text": ""
+      },
+      "images": {
+        "capsule": "https://assets.isthereanydeal.com/018d937f-3e89-70ec-9343-ea7ff430d5da/boxart.jpg?t=1787515513"
+      },
+      "trailer": "https://video.akamai.steamstatic.com/store_trailers/1230140/272479/9e245c91f7ae55102263efde595069ec2f912322/1750645982/hls_264_master.m3u8?t=1584765043",
+      "steam_url": "https://store.steampowered.com/app/1230140",
+      "prices": {
+        "USD": {
+          "current": 8.39,
+          "regular": 20.99,
+          "low": 8.39,
+          "low_1y": 8.39,
+          "cut": 60,
+          "currency": "USD",
+          "symbol": "$",
+          "is_atl": true
+        },
+        "CNY": {
+          "current": 29.2,
+          "regular": 73,
+          "low": 29.2,
+          "low_1y": 29.2,
+          "cut": 60,
           "currency": "CNY",
           "symbol": "¥",
           "is_atl": true
@@ -16328,54 +16376,6 @@
           "low": 18,
           "low_1y": 18,
           "cut": 50,
-          "currency": "CNY",
-          "symbol": "¥",
-          "is_atl": true
-        }
-      }
-    },
-    {
-      "id": "018d937f-2b35-72da-b450-6bde24754e0e",
-      "title": "GreedFall",
-      "slug": "greedfall",
-      "appid": 606880,
-      "tier": "known",
-      "is_atl": true,
-      "is_notable": false,
-      "tags": [
-        "RPG",
-        "Open World",
-        "Character Customization",
-        "Singleplayer",
-        "Choices Matter"
-      ],
-      "reviews": {
-        "score": 75,
-        "count": 18631,
-        "text": ""
-      },
-      "images": {
-        "capsule": "https://assets.isthereanydeal.com/018d937f-2b35-72da-b450-6bde24754e0e/boxart.jpg?t=1786384588"
-      },
-      "trailer": "https://video.akamai.steamstatic.com/store_trailers/606880/381057/b32b713c9e8dc3a830c674b14a15890c1886752a/1750561688/hls_264_master.m3u8?t=1625049015",
-      "steam_url": "https://store.steampowered.com/app/606880",
-      "prices": {
-        "USD": {
-          "current": 3.49,
-          "regular": 34.99,
-          "low": 3.49,
-          "low_1y": 3.49,
-          "cut": 90,
-          "currency": "USD",
-          "symbol": "$",
-          "is_atl": true
-        },
-        "CNY": {
-          "current": 14.9,
-          "regular": 149,
-          "low": 14.9,
-          "low_1y": 13,
-          "cut": 90,
           "currency": "CNY",
           "symbol": "¥",
           "is_atl": true
