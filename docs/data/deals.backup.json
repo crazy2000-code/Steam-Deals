@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:26:54.832083+00:00",
+  "generated_at": "2026-12-22T00:47:02.222330+00:00",
   "total": 300,
   "games": [
     {
@@ -4092,7 +4092,7 @@
           "current": 29.99,
           "regular": 49.99,
           "low": 29.99,
-          "low_1y": 24.99,
+          "low_1y": 24.95,
           "cut": 40,
           "currency": "USD",
           "symbol": "$",
@@ -8371,11 +8371,11 @@
       ],
       "reviews": {
         "score": 72,
-        "count": 70362,
+        "count": 70363,
         "text": ""
       },
       "images": {
-        "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172710/capsule_616x353.jpg"
+        "capsule": "https://assets.isthereanydeal.com/018d937f-643b-702c-9304-4cb50e93fc84/boxart.jpg?t=1797871805"
       },
       "trailer": "https://video.akamai.steamstatic.com/store_trailers/1172710/1848888091/5f28027a27f8e601905f0b2e9c49053446ffdb82/1795779729/hls_264_master.m3u8?t=1796127067",
       "steam_url": "https://store.steampowered.com/app/1172710",
@@ -10124,7 +10124,7 @@
           "current": 19.99,
           "regular": 39.99,
           "low": 19.99,
-          "low_1y": 17.85,
+          "low_1y": 17.75,
           "cut": 50,
           "currency": "USD",
           "symbol": "$",
@@ -10575,11 +10575,11 @@
       ],
       "reviews": {
         "score": 90,
-        "count": 43981,
+        "count": 44030,
         "text": ""
       },
       "images": {
-        "capsule": "https://assets.isthereanydeal.com/018d937f-19fb-7217-975a-17a42a2760f3/boxart.jpg?t=1797578103"
+        "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1129580/capsule_616x353.jpg"
       },
       "trailer": "https://video.akamai.steamstatic.com/store_trailers/1129580/880830295/f438a9084babbfe4f3ff2359bdc8144c0aa17591/1781196153/hls_264_master.m3u8?t=1781198182",
       "steam_url": "https://store.steampowered.com/app/1129580",
@@ -13763,6 +13763,54 @@
       }
     },
     {
+      "id": "018d937e-f8f3-70da-8c77-7155fdb347a0",
+      "title": "Red Orchestra 2 - Digital Deluxe Upgrade",
+      "slug": "red-orchestra-2-digital-deluxe-upgrade",
+      "appid": 35450,
+      "tier": "known",
+      "is_atl": true,
+      "is_notable": false,
+      "tags": [
+        "World War II",
+        "Realistic",
+        "FPS",
+        "Multiplayer",
+        "Wargame"
+      ],
+      "reviews": {
+        "score": 93,
+        "count": 24955,
+        "text": ""
+      },
+      "images": {
+        "capsule": "https://assets.isthereanydeal.com/018d937e-f8f3-70da-8c77-7155fdb347a0/boxart.jpg"
+      },
+      "trailer": null,
+      "steam_url": "https://store.steampowered.com/app/35450",
+      "prices": {
+        "USD": {
+          "current": 2.49,
+          "regular": 9.99,
+          "low": 2.49,
+          "low_1y": 2.49,
+          "cut": 75,
+          "currency": "USD",
+          "symbol": "$",
+          "is_atl": true
+        },
+        "CNY": {
+          "current": 9,
+          "regular": 36,
+          "low": 9,
+          "low_1y": 9,
+          "cut": 75,
+          "currency": "CNY",
+          "symbol": "¥",
+          "is_atl": true
+        }
+      }
+    },
+    {
       "id": "018d937f-4afa-7352-8b14-1a888eef43a4",
       "title": "Farthest Frontier",
       "slug": "farthest-frontier",
@@ -14451,7 +14499,7 @@
       ],
       "reviews": {
         "score": 84,
-        "count": 23180,
+        "count": 23196,
         "text": ""
       },
       "images": {
@@ -16338,54 +16386,6 @@
           "low": 54,
           "low_1y": 49.68,
           "cut": 50,
-          "currency": "CNY",
-          "symbol": "¥",
-          "is_atl": true
-        }
-      }
-    },
-    {
-      "id": "018d937f-2966-704c-8f18-045f3da411ef",
-      "title": "Drug Dealer Simulator",
-      "slug": "drug-dealer-simulator",
-      "appid": 682990,
-      "tier": "known",
-      "is_atl": true,
-      "is_notable": false,
-      "tags": [
-        "Simulation",
-        "Crime",
-        "Action",
-        "Indie",
-        "Singleplayer"
-      ],
-      "reviews": {
-        "score": 85,
-        "count": 18340,
-        "text": ""
-      },
-      "images": {
-        "capsule": "https://assets.isthereanydeal.com/018d937f-2966-704c-8f18-045f3da411ef/boxart.jpg?t=1797353122"
-      },
-      "trailer": "https://video.akamai.steamstatic.com/store_trailers/682990/746148/93cf735bc6094261af912ad87189798ada233e30/1750570710/hls_264_master.m3u8?t=1724674307",
-      "steam_url": "https://store.steampowered.com/app/682990",
-      "prices": {
-        "USD": {
-          "current": 1.79,
-          "regular": 19.99,
-          "low": 1.79,
-          "low_1y": 1.37,
-          "cut": 91,
-          "currency": "USD",
-          "symbol": "$",
-          "is_atl": true
-        },
-        "CNY": {
-          "current": 6.3,
-          "regular": 70,
-          "low": 6.3,
-          "low_1y": 4.79,
-          "cut": 91,
           "currency": "CNY",
           "symbol": "¥",
           "is_atl": true
