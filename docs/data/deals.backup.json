@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:27:43.989721+00:00",
+  "generated_at": "2026-12-23T23:16:30.494623+00:00",
   "total": 300,
   "games": [
     {
@@ -6306,7 +6306,7 @@
           "current": 63.6,
           "regular": 159,
           "low": 63.6,
-          "low_1y": 63.6,
+          "low_1y": 63.51,
           "cut": 60,
           "currency": "CNY",
           "symbol": "¥",
@@ -6480,7 +6480,7 @@
           "current": 152.6,
           "regular": 218,
           "low": 152.6,
-          "low_1y": 152.6,
+          "low_1y": 152,
           "cut": 30,
           "currency": "CNY",
           "symbol": "¥",
@@ -8941,11 +8941,11 @@
       ],
       "reviews": {
         "score": 87,
-        "count": 62373,
+        "count": 62428,
         "text": ""
       },
       "images": {
-        "capsule": "https://assets.isthereanydeal.com/018d937f-6993-7288-8655-db3300f50295/boxart.jpg?t=1797251417"
+        "capsule": "https://assets.isthereanydeal.com/018d937f-6993-7288-8655-db3300f50295/boxart.jpg?t=1798041052"
       },
       "trailer": "https://video.akamai.steamstatic.com/store_trailers/1659040/489970123/756c6b61b74d8a0ffe5b40d505d9a2d5325dc07a/1780394208/hls_264_master.m3u8?t=1780701513",
       "steam_url": "https://store.steampowered.com/app/1659040",
@@ -10250,64 +10250,6 @@
           "current": 3.85,
           "regular": 38.5,
           "cut": 90,
-          "low": null,
-          "low_1y": null,
-          "currency": "MYR",
-          "symbol": "RM",
-          "is_atl": true
-        }
-      }
-    },
-    {
-      "id": "018d937f-4c71-73cc-bb02-d19a70711629",
-      "title": "GUILTY GEAR -STRIVE-",
-      "slug": "guilty-gear-strive",
-      "appid": 1384160,
-      "tier": "known",
-      "is_atl": true,
-      "is_notable": false,
-      "tags": [
-        "Fighting",
-        "2D Fighter",
-        "Great Soundtrack",
-        "Anime",
-        "PvP"
-      ],
-      "reviews": {
-        "score": 88,
-        "count": 48232,
-        "text": ""
-      },
-      "images": {
-        "capsule": "https://assets.isthereanydeal.com/018d937f-4c71-73cc-bb02-d19a70711629/boxart.jpg?t=1796980524"
-      },
-      "trailer": "https://video.akamai.steamstatic.com/store_trailers/1384160/1202603821/4f0f6690f2e280e0e546d40ed193d6496cc5668c/1774421240/hls_264_master.m3u8?t=1774423103",
-      "steam_url": "https://store.steampowered.com/app/1384160",
-      "prices": {
-        "USD": {
-          "current": 19.99,
-          "regular": 39.99,
-          "low": 19.99,
-          "low_1y": 16.36,
-          "cut": 50,
-          "currency": "USD",
-          "symbol": "$",
-          "is_atl": true
-        },
-        "CNY": {
-          "current": 109,
-          "regular": 218,
-          "low": 109,
-          "low_1y": 109,
-          "cut": 50,
-          "currency": "CNY",
-          "symbol": "¥",
-          "is_atl": true
-        },
-        "MYR": {
-          "current": 79.5,
-          "regular": 159.0,
-          "cut": 50,
           "low": null,
           "low_1y": null,
           "currency": "MYR",
@@ -11637,6 +11579,16 @@
           "currency": "CNY",
           "symbol": "¥",
           "is_atl": true
+        },
+        "MYR": {
+          "current": 140.03,
+          "regular": 209.0,
+          "cut": 33,
+          "low": null,
+          "low_1y": null,
+          "currency": "MYR",
+          "symbol": "RM",
+          "is_atl": true
         }
       }
     },
@@ -12841,6 +12793,54 @@
       }
     },
     {
+      "id": "018d937f-3c5e-724e-b30a-87b572ebb5cc",
+      "title": "DJMAX RESPECT V",
+      "slug": "djmax-respect-v",
+      "appid": 960170,
+      "tier": "known",
+      "is_atl": true,
+      "is_notable": false,
+      "tags": [
+        "Rhythm",
+        "Music",
+        "Casual",
+        "Anime",
+        "Action"
+      ],
+      "reviews": {
+        "score": 89,
+        "count": 30342,
+        "text": ""
+      },
+      "images": {
+        "capsule": "https://assets.isthereanydeal.com/018d937f-3c5e-724e-b30a-87b572ebb5cc/boxart.jpg?t=1796276111"
+      },
+      "trailer": "https://video.akamai.steamstatic.com/store_trailers/960170/742394/c8dd37fe1b6cb32a56c0250342406c08543934c6/1750601234/hls_264_master.m3u8?t=1724069331",
+      "steam_url": "https://store.steampowered.com/app/960170",
+      "prices": {
+        "USD": {
+          "current": 4.99,
+          "regular": 49.99,
+          "low": 4.99,
+          "low_1y": 4.99,
+          "cut": 90,
+          "currency": "USD",
+          "symbol": "$",
+          "is_atl": true
+        },
+        "CNY": {
+          "current": 13.8,
+          "regular": 138,
+          "low": 13.8,
+          "low_1y": 13.8,
+          "cut": 90,
+          "currency": "CNY",
+          "symbol": "¥",
+          "is_atl": true
+        }
+      }
+    },
+    {
       "id": "018d937e-ea28-7385-82ae-194daaa9ee01",
       "title": "Bright Memory",
       "slug": "bright-memory",
@@ -12882,54 +12882,6 @@
           "low": 8.7,
           "low_1y": 8,
           "cut": 70,
-          "currency": "CNY",
-          "symbol": "¥",
-          "is_atl": true
-        }
-      }
-    },
-    {
-      "id": "018d937f-3c5e-724e-b30a-87b572ebb5cc",
-      "title": "DJMAX RESPECT V",
-      "slug": "djmax-respect-v",
-      "appid": 960170,
-      "tier": "known",
-      "is_atl": true,
-      "is_notable": false,
-      "tags": [
-        "Rhythm",
-        "Music",
-        "Casual",
-        "Anime",
-        "Action"
-      ],
-      "reviews": {
-        "score": 89,
-        "count": 30221,
-        "text": ""
-      },
-      "images": {
-        "capsule": "https://assets.isthereanydeal.com/018d937f-3c5e-724e-b30a-87b572ebb5cc/boxart.jpg?t=1796276111"
-      },
-      "trailer": "https://video.akamai.steamstatic.com/store_trailers/960170/742394/c8dd37fe1b6cb32a56c0250342406c08543934c6/1750601234/hls_264_master.m3u8?t=1724069331",
-      "steam_url": "https://store.steampowered.com/app/960170",
-      "prices": {
-        "USD": {
-          "current": 4.99,
-          "regular": 49.99,
-          "low": 4.99,
-          "low_1y": 4.99,
-          "cut": 90,
-          "currency": "USD",
-          "symbol": "$",
-          "is_atl": true
-        },
-        "CNY": {
-          "current": 13.8,
-          "regular": 138,
-          "low": 13.8,
-          "low_1y": 13.8,
-          "cut": 90,
           "currency": "CNY",
           "symbol": "¥",
           "is_atl": true
@@ -13481,11 +13433,11 @@
       ],
       "reviews": {
         "score": 79,
-        "count": 26040,
+        "count": 26123,
         "text": ""
       },
       "images": {
-        "capsule": "https://assets.isthereanydeal.com/018d937f-1cb1-702e-a894-fe1ef2d6630c/boxart.jpg?t=1796910923"
+        "capsule": "https://assets.isthereanydeal.com/018d937f-1cb1-702e-a894-fe1ef2d6630c/boxart.jpg?t=1798046122"
       },
       "trailer": "https://video.akamai.steamstatic.com/store_trailers/392160/552432/9fcac616e3569125409fb2e92bd51a643b945951/1750524717/hls_264_master.m3u8?t=1686818256",
       "steam_url": "https://store.steampowered.com/app/392160",
@@ -14421,54 +14373,6 @@
           "currency": "CNY",
           "symbol": "¥",
           "is_atl": true
-        }
-      }
-    },
-    {
-      "id": "018d937e-fa66-7175-9bff-eaf27afed778",
-      "title": "Depth 4-Pack",
-      "slug": "depth-4-pack",
-      "appid": 274940,
-      "tier": "known",
-      "is_atl": true,
-      "is_notable": false,
-      "tags": [
-        "Shooter",
-        "Underwater",
-        "Multiplayer",
-        "Atmospheric",
-        "Team-Based"
-      ],
-      "reviews": {
-        "score": 89,
-        "count": 23637,
-        "text": ""
-      },
-      "images": {
-        "capsule": "https://assets.isthereanydeal.com/018d937e-fa66-7175-9bff-eaf27afed778/boxart.jpg"
-      },
-      "trailer": "https://video.akamai.steamstatic.com/store_trailers/274940/94636/ccc9050bcf405bb992f9cd0f71b61b60509b61d8/1750500306/hls_264_master.m3u8?t=1753678658",
-      "steam_url": "https://store.steampowered.com/app/274940",
-      "prices": {
-        "USD": {
-          "current": 14.99,
-          "regular": 59.99,
-          "low": 14.99,
-          "low_1y": 14.99,
-          "cut": 75,
-          "currency": "USD",
-          "symbol": "$",
-          "is_atl": true
-        },
-        "CNY": {
-          "current": 49.5,
-          "regular": 198,
-          "low": 39,
-          "low_1y": 49.5,
-          "cut": 75,
-          "currency": "CNY",
-          "symbol": "¥",
-          "is_atl": false
         }
       }
     },
@@ -16375,6 +16279,102 @@
           "regular": 144,
           "low": 72,
           "low_1y": 72,
+          "cut": 50,
+          "currency": "CNY",
+          "symbol": "¥",
+          "is_atl": true
+        }
+      }
+    },
+    {
+      "id": "018d9801-129f-71e4-bf23-a69d51c66d4e",
+      "title": "Soulmask",
+      "slug": "soulmask",
+      "appid": 2646460,
+      "tier": "known",
+      "is_atl": true,
+      "is_notable": false,
+      "tags": [
+        "Open World Survival Craft",
+        "Survival",
+        "Base Building",
+        "Open World",
+        "Crafting"
+      ],
+      "reviews": {
+        "score": 76,
+        "count": 18951,
+        "text": ""
+      },
+      "images": {
+        "capsule": "https://assets.isthereanydeal.com/018d9801-129f-71e4-bf23-a69d51c66d4e/boxart.jpg?t=1794369623"
+      },
+      "trailer": null,
+      "steam_url": "https://store.steampowered.com/app/2646460",
+      "prices": {
+        "USD": {
+          "current": 17.99,
+          "regular": 29.99,
+          "low": 17.99,
+          "low_1y": 17.99,
+          "cut": 40,
+          "currency": "USD",
+          "symbol": "$",
+          "is_atl": true
+        },
+        "CNY": {
+          "current": 64.8,
+          "regular": 108,
+          "low": 64.8,
+          "low_1y": 64.8,
+          "cut": 40,
+          "currency": "CNY",
+          "symbol": "¥",
+          "is_atl": true
+        }
+      }
+    },
+    {
+      "id": "018d937f-6e56-73da-8af4-5c76f0131ad5",
+      "title": "Mechabellum",
+      "slug": "mechabellum",
+      "appid": 669330,
+      "tier": "known",
+      "is_atl": true,
+      "is_notable": false,
+      "tags": [
+        "Auto Battler",
+        "Mechs",
+        "Strategy",
+        "Wargame",
+        "Tactical"
+      ],
+      "reviews": {
+        "score": 84,
+        "count": 18723,
+        "text": ""
+      },
+      "images": {
+        "capsule": "https://assets.isthereanydeal.com/018d937f-6e56-73da-8af4-5c76f0131ad5/boxart.jpg?t=1797835824"
+      },
+      "trailer": "https://video.akamai.steamstatic.com/store_trailers/669330/832919341/0e1dba1c962332698d7145e805ca79212062964d/1790080201/hls_264_master.m3u8?t=1790082835",
+      "steam_url": "https://store.steampowered.com/app/669330",
+      "prices": {
+        "USD": {
+          "current": 7.49,
+          "regular": 14.99,
+          "low": 7.49,
+          "low_1y": 7.05,
+          "cut": 50,
+          "currency": "USD",
+          "symbol": "$",
+          "is_atl": true
+        },
+        "CNY": {
+          "current": 18,
+          "regular": 36,
+          "low": 18,
+          "low_1y": 18,
           "cut": 50,
           "currency": "CNY",
           "symbol": "¥",
