@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:39:47.271150+00:00",
+  "generated_at": "2026-12-24T22:56:22.258185+00:00",
   "total": 300,
   "games": [
     {
@@ -9931,7 +9931,7 @@
         "text": ""
       },
       "images": {
-        "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/3097560/capsule_616x353.jpg"
+        "capsule": "https://assets.isthereanydeal.com/01920485-bb29-726b-b2a2-448897d3bfd9/boxart.jpg?t=1798121418"
       },
       "trailer": "https://video.akamai.steamstatic.com/store_trailers/3097560/1060471306/c697feb76a3b55d12f03ffb74d71db8fe2209e5a/1750950245/hls_264_master.m3u8?t=1750961635",
       "steam_url": "https://store.steampowered.com/app/3097560",
@@ -14473,6 +14473,54 @@
       }
     },
     {
+      "id": "018d937e-fa66-7175-9bff-eaf27afed778",
+      "title": "Depth 4-Pack",
+      "slug": "depth-4-pack",
+      "appid": 274940,
+      "tier": "known",
+      "is_atl": true,
+      "is_notable": false,
+      "tags": [
+        "Shooter",
+        "Underwater",
+        "Multiplayer",
+        "Atmospheric",
+        "Team-Based"
+      ],
+      "reviews": {
+        "score": 89,
+        "count": 23637,
+        "text": ""
+      },
+      "images": {
+        "capsule": "https://assets.isthereanydeal.com/018d937e-fa66-7175-9bff-eaf27afed778/boxart.jpg"
+      },
+      "trailer": "https://video.akamai.steamstatic.com/store_trailers/274940/94636/ccc9050bcf405bb992f9cd0f71b61b60509b61d8/1750500306/hls_264_master.m3u8?t=1753678658",
+      "steam_url": "https://store.steampowered.com/app/274940",
+      "prices": {
+        "USD": {
+          "current": 14.99,
+          "regular": 59.99,
+          "low": 14.99,
+          "low_1y": 14.99,
+          "cut": 75,
+          "currency": "USD",
+          "symbol": "$",
+          "is_atl": true
+        },
+        "CNY": {
+          "current": 49.5,
+          "regular": 198,
+          "low": 39,
+          "low_1y": 49.5,
+          "cut": 75,
+          "currency": "CNY",
+          "symbol": "¥",
+          "is_atl": false
+        }
+      }
+    },
+    {
       "id": "018d937f-0e14-70a4-a208-80394437e425",
       "title": "Depth",
       "slug": "depth",
@@ -16328,54 +16376,6 @@
           "low": 22,
           "low_1y": 20.24,
           "cut": 75,
-          "currency": "CNY",
-          "symbol": "¥",
-          "is_atl": true
-        }
-      }
-    },
-    {
-      "id": "018d937f-7af0-701a-b38f-5cc5d971b132",
-      "title": "ATLYSS",
-      "slug": "atlyss",
-      "appid": 2768430,
-      "tier": "known",
-      "is_atl": true,
-      "is_notable": false,
-      "tags": [
-        "Action RPG",
-        "Character Customization",
-        "RPG",
-        "Sexual Content",
-        "Cute"
-      ],
-      "reviews": {
-        "score": 96,
-        "count": 19510,
-        "text": ""
-      },
-      "images": {
-        "capsule": "https://assets.isthereanydeal.com/018d937f-7af0-701a-b38f-5cc5d971b132/boxart.jpg?t=1790877403"
-      },
-      "trailer": "https://video.akamai.steamstatic.com/store_trailers/2768430/786906/b9b07521786cfc7404a6d426b62d835364e18d66/1750819785/hls_264_master.m3u8?t=1760152060",
-      "steam_url": "https://store.steampowered.com/app/2768430",
-      "prices": {
-        "USD": {
-          "current": 4.99,
-          "regular": 9.99,
-          "low": 4.99,
-          "low_1y": 4.99,
-          "cut": 50,
-          "currency": "USD",
-          "symbol": "$",
-          "is_atl": true
-        },
-        "CNY": {
-          "current": 21,
-          "regular": 42,
-          "low": 21,
-          "low_1y": 21,
-          "cut": 50,
           "currency": "CNY",
           "symbol": "¥",
           "is_atl": true
