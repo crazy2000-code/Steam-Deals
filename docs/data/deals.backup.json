@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:49:22.707411+00:00",
+  "generated_at": "2026-12-26T21:47:51.916367+00:00",
   "total": 300,
   "games": [
     {
@@ -13657,54 +13657,6 @@
       }
     },
     {
-      "id": "018d937f-0e14-70a4-a208-80394437e425",
-      "title": "Depth",
-      "slug": "depth",
-      "appid": 274940,
-      "tier": "known",
-      "is_atl": true,
-      "is_notable": false,
-      "tags": [
-        "Shooter",
-        "Underwater",
-        "Multiplayer",
-        "Atmospheric",
-        "Team-Based"
-      ],
-      "reviews": {
-        "score": 89,
-        "count": 23637,
-        "text": ""
-      },
-      "images": {
-        "capsule": "https://assets.isthereanydeal.com/018d937f-0e14-70a4-a208-80394437e425/boxart.jpg?t=1793068829"
-      },
-      "trailer": "https://video.akamai.steamstatic.com/store_trailers/274940/94636/ccc9050bcf405bb992f9cd0f71b61b60509b61d8/1750500306/hls_264_master.m3u8?t=1753678658",
-      "steam_url": "https://store.steampowered.com/app/274940",
-      "prices": {
-        "USD": {
-          "current": 4.99,
-          "regular": 19.99,
-          "low": 4.99,
-          "low_1y": 4.99,
-          "cut": 75,
-          "currency": "USD",
-          "symbol": "$",
-          "is_atl": true
-        },
-        "CNY": {
-          "current": 17,
-          "regular": 68,
-          "low": 17,
-          "low_1y": 17,
-          "cut": 75,
-          "currency": "CNY",
-          "symbol": "¥",
-          "is_atl": true
-        }
-      }
-    },
-    {
       "id": "018d937e-fa66-7175-9bff-eaf27afed778",
       "title": "Depth 4-Pack",
       "slug": "depth-4-pack",
@@ -13749,6 +13701,54 @@
           "currency": "CNY",
           "symbol": "¥",
           "is_atl": false
+        }
+      }
+    },
+    {
+      "id": "018d937f-0e14-70a4-a208-80394437e425",
+      "title": "Depth",
+      "slug": "depth",
+      "appid": 274940,
+      "tier": "known",
+      "is_atl": true,
+      "is_notable": false,
+      "tags": [
+        "Shooter",
+        "Underwater",
+        "Multiplayer",
+        "Atmospheric",
+        "Team-Based"
+      ],
+      "reviews": {
+        "score": 89,
+        "count": 23637,
+        "text": ""
+      },
+      "images": {
+        "capsule": "https://assets.isthereanydeal.com/018d937f-0e14-70a4-a208-80394437e425/boxart.jpg?t=1793068829"
+      },
+      "trailer": "https://video.akamai.steamstatic.com/store_trailers/274940/94636/ccc9050bcf405bb992f9cd0f71b61b60509b61d8/1750500306/hls_264_master.m3u8?t=1753678658",
+      "steam_url": "https://store.steampowered.com/app/274940",
+      "prices": {
+        "USD": {
+          "current": 4.99,
+          "regular": 19.99,
+          "low": 4.99,
+          "low_1y": 4.99,
+          "cut": 75,
+          "currency": "USD",
+          "symbol": "$",
+          "is_atl": true
+        },
+        "CNY": {
+          "current": 17,
+          "regular": 68,
+          "low": 17,
+          "low_1y": 17,
+          "cut": 75,
+          "currency": "CNY",
+          "symbol": "¥",
+          "is_atl": true
         }
       }
     },
