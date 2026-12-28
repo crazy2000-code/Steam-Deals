@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:53:44.850129+00:00",
+  "generated_at": "2026-12-27T22:17:49.302486+00:00",
   "total": 300,
   "games": [
     {
@@ -15557,6 +15557,54 @@
       }
     },
     {
+      "id": "018d937e-f996-7177-991c-d9dddc33db01",
+      "title": "Viscera Cleanup Detail 4-Pack",
+      "slug": "viscera-cleanup-detail-4-pack",
+      "appid": 246900,
+      "tier": "known",
+      "is_atl": true,
+      "is_notable": false,
+      "tags": [
+        "Simulation",
+        "Gore",
+        "Multiplayer",
+        "Cleaning",
+        "Co-op"
+      ],
+      "reviews": {
+        "score": 92,
+        "count": 18143,
+        "text": ""
+      },
+      "images": {
+        "capsule": "https://assets.isthereanydeal.com/018d937e-f996-7177-991c-d9dddc33db01/boxart.jpg"
+      },
+      "trailer": "https://video.akamai.steamstatic.com/store_trailers/246900/45383/ec5f214734dde8df74871e10616ef900a4cba3c9/1750487283/hls_264_master.m3u8?t=1447378612",
+      "steam_url": "https://store.steampowered.com/app/246900",
+      "prices": {
+        "USD": {
+          "current": 13.99,
+          "regular": 34.99,
+          "low": 13.99,
+          "low_1y": 11.48,
+          "cut": 60,
+          "currency": "USD",
+          "symbol": "$",
+          "is_atl": true
+        },
+        "CNY": {
+          "current": 51.2,
+          "regular": 128,
+          "low": 34.99,
+          "low_1y": 51.2,
+          "cut": 60,
+          "currency": "CNY",
+          "symbol": "¥",
+          "is_atl": false
+        }
+      }
+    },
+    {
       "id": "018d937f-03d8-729c-8f6d-34d2c739e6ba",
       "title": "Fallout 3",
       "slug": "fallout-3",
@@ -16311,54 +16359,6 @@
           "currency": "CNY",
           "symbol": "¥",
           "is_atl": false
-        }
-      }
-    },
-    {
-      "id": "018d937f-3886-7218-b451-22fe4ca4bb4c",
-      "title": "Streets of Rage 4",
-      "slug": "streets-of-rage-4",
-      "appid": 985890,
-      "tier": "known",
-      "is_atl": true,
-      "is_notable": false,
-      "tags": [
-        "Beat 'em up",
-        "Action",
-        "Indie",
-        "2D",
-        "Fighting"
-      ],
-      "reviews": {
-        "score": 92,
-        "count": 17509,
-        "text": ""
-      },
-      "images": {
-        "capsule": "https://assets.isthereanydeal.com/018d937f-3886-7218-b451-22fe4ca4bb4c/boxart.jpg?t=1787874615"
-      },
-      "trailer": "https://video.akamai.steamstatic.com/store_trailers/985890/282435/4f956e9e1d89af3ce8e24fd82d45e2189d88a226/1750604253/hls_264_master.m3u8?t=1588284724",
-      "steam_url": "https://store.steampowered.com/app/985890",
-      "prices": {
-        "USD": {
-          "current": 4.99,
-          "regular": 24.99,
-          "low": 4.99,
-          "low_1y": 4.99,
-          "cut": 80,
-          "currency": "USD",
-          "symbol": "$",
-          "is_atl": true
-        },
-        "CNY": {
-          "current": 15.2,
-          "regular": 76,
-          "low": 15.2,
-          "low_1y": 14.8,
-          "cut": 80,
-          "currency": "CNY",
-          "symbol": "¥",
-          "is_atl": true
         }
       }
     }
